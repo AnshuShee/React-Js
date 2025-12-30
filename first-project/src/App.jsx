@@ -23,7 +23,7 @@ function App() {
   <BrowerRouter>
   <Routes>
     <Route path='./components/Gallery' element={<Gallery/>}></Route>
-    <Route path='/' element={<Cardholder/>}></Route>
+    <Route path='./components/Cardholder' element={<Cardholder/>}></Route>
   </Routes>
   </BrowerRouter>
 
