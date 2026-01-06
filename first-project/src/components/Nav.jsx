@@ -1,4 +1,6 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
+
 
 export default function Nav() {
   return (
@@ -8,7 +10,7 @@ export default function Nav() {
       <h1>MyLOGO</h1>
     </div>
     <div className='link'>
-      <p>Home</p>
+      <Link to="./Cardholder">Home</Link>
       <p>About Us</p>
       <p>Contact Us</p>
     </div>

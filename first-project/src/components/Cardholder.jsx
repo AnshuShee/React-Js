@@ -8,6 +8,8 @@ import { useState } from 'react'
 
 
 export default function Cardholder(Element) {
+    var [name,setName] = useState(null);
+
 return (
     //install package(library) -> terminal -> npm install react-route-dom
 <div className="content">
